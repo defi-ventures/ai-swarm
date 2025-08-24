@@ -94,9 +94,9 @@ Users → Global Load Balancer → Regional Cluster Heads → Local Worker Nodes
 - Model discovery and capability querying
 
 #### Scalability Targets
-- **Phase 1:** 5-10 clusters, 100-500 worker nodes
-- **Phase 2:** 50+ clusters, 1000+ worker nodes globally
-- **Phase 3:** Enterprise-grade with 10,000+ nodes
+- **Phase 1:** 5-10 clusters, 50-100 worker nodes
+- **Phase 2:** 50+ clusters, 500+ worker nodes globally
+- **Phase 3:** Enterprise-grade with 1000+ nodes
 
 ---
 
